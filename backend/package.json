@@ -1,0 +1,18 @@
+{
+  "name": "blockinity-backend",
+  "version": "1.0.0",
+  "description": "Multi-chain balance and credential query API",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "gen-key": "node -e \"const {generateApiKey,insertApiKey}=require('./src/auth/apikeys');const k=generateApiKey();const rec=insertApiKey({userId:'service_discussier',name:'Discussier v2',keyHash:k.keyHash,prefix:k.prefix});console.log('Key:',k.fullKey);console.log('Record:',rec)\""
+  },
+  "dependencies": {
+    "@mysten/sui": "^1.45.2",
+    "@solana/web3.js": "^1.95.0",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0",
+    "express": "^4.21.0"
+  }
+}
