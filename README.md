@@ -84,6 +84,7 @@ npm run build         # production build to ../public/
 ## Use Cases
 
 - **Gated referral programs** — Only accept affiliates who meet criteria (10k+ followers, active GitHub). Integrates with [Blockral](https://blockral.com)
+- **Pricing** — $1.00 per wallet verification on blockinity.com, free to self-host
 - **DAO membership** — Gate governance on verified identity. Prevent sybil attacks with credential requirements
 - **Token launch allowlists** — Build allowlists based on verifiable credentials instead of manual spreadsheets
 - **Forum access** — Token-gated forums on [Discussier](https://discussier.com) using Blockinity credentials

@@ -67,7 +67,7 @@ export function renderCredentials(outlet: HTMLElement): void {
           try {
             const deductResult = await BA.deduct('blockinity_verify');
             if (!deductResult.success) {
-              showToast(`Insufficient credits. Need $2.50. Buy more at ${deductResult.buy_credits_url || 'alexiuz.com/credits'}`, 'error');
+              showToast(`Insufficient credits. Need $1.00. Buy more at ${deductResult.buy_credits_url || 'alexiuz.com/credits'}`, 'error');
               btn.disabled = false;
               btn.textContent = origText;
               return;
